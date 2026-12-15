@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>萌芽录 隐私政策</title>
+<style>
+  :root { --ink: #1B1D22; --soft: #5B606C; --line: #ECE6E2; --accent: #F05A35; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #FFF9F6; color: var(--ink); font: 16px/1.75 -apple-system, "PingFang SC", "Helvetica Neue", sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 48px 22px 80px; }
+  header { margin-bottom: 8px; }
+  h1 { font-size: 28px; margin: 0; }
+  .meta { color: var(--soft); font-size: 14px; margin: 4px 0 28px; }
+  section { background: #fff; border: 1px solid var(--line); border-radius: 18px; padding: 22px 24px; margin-bottom: 14px; }
+  h2 { font-size: 18px; margin: 0 0 8px; }
+  h3 { font-size: 16px; margin: 20px 0 6px; }
+  table { display: block; overflow-x: auto; border-collapse: collapse; font-size: 13px; line-height: 1.55; margin: 8px 0 12px; }
+  th, td { border: 1px solid var(--line); padding: 7px 9px; text-align: left; vertical-align: top; min-width: 96px; }
+  th { background: #fff; font-weight: 600; white-space: nowrap; }
+  td:nth-child(4) { min-width: 220px; }
+  p, li { color: var(--soft); margin: 6px 0; }
+  ul { padding-left: 20px; margin: 6px 0; }
+  strong { color: var(--ink); }
+  a { color: var(--accent); }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>萌芽录 隐私政策</h1>
+  </header>
+  <p class="meta">生效日期：2026 年 12 月 15 日 · 适用版本：1.0.0 及以后 · <a href="privacy-policy.html">English</a></p>
+  <section>
+    <h2>一、概述</h2>
+    <p>萌芽录（英文名 Mengya，以下简称「本应用」）是一款供<strong>成年家长</strong>记录自己孩子成长的本地应用。本政策说明本应用如何处理你的信息。</p>
+    <p>一句话概括：<strong>你在本应用中记录的所有内容只保存在你自己的设备上，我们收不到、看不到，也不会上传到任何服务器。</strong>本应用没有账号体系，不需要注册登录。为维持免费运营，本应用含少量广告（开屏广告与可选的激励视频），并使用友盟统计改进产品；这些第三方 SDK 只会处理设备与使用信息，<strong>不会接触你记录的宝宝资料、照片和视频</strong>，详见第二节中的「第三方 SDK」。</p>
+  </section>
+  <section>
+    <h2>二、我们收集哪些信息</h2>
+    <p><strong>我们（开发者）不收集、不接收你的个人信息，也没有自己的服务器。</strong></p>
+    <ul>
+      <li>你填写的宝宝资料（姓名、生日、性别、血型等）、照片、视频、语音、生长测量、疫苗与接种记录、里程碑、喂养 / 睡眠等日常记录、提醒和家庭成员称呼，<strong>只保存在本机的 App 沙盒内</strong>，不会发送给我们或任何第三方。</li>
+      <li>本应用自身的代码不读取设备标识符、广告标识符（IDFA）或位置信息。下方「第三方 SDK」所列的广告与统计 SDK 会按各自的隐私政策处理设备信息；其中读取 IDFA 仅在你于系统弹窗中允许「跨 App 追踪」后才会发生。</li>
+      <li>App 意外退出时，本应用会在<strong>本机</strong>记录当时的页面、版本号和技术信息；这些记录不会自动发送，你可以在「设置 › 崩溃记录」中查看、复制或清空。</li>
+    </ul>
+    <h3>第三方 SDK</h3>
+    <p>为展示广告和统计 App 使用情况，本应用接入了下列第三方 SDK。它们由各自的提供方运营，按其隐私政策处理信息；我们不会把你记录的宝宝资料、照片、视频或任何内容提供给它们。</p>
+    <table>
+      <tr><th>SDK</th><th>提供方</th><th>用途</th><th>可能处理的信息</th><th>何时启用</th><th>隐私政策</th></tr>
+      <tr><td>Taku 广告聚合 SDK（AnyThink）</td><td>广州塔酷信息科技有限公司</td><td>广告请求、展示、监测与反作弊</td><td>设备品牌与型号、系统版本、屏幕信息、设备语言与时区、运营商代码、限制广告追踪状态、CPU 信息、开机时间、存储与内存容量、IDFV、IP 地址、网络类型与信号、广告展示与点击、崩溃与性能数据；IDFA（仅在你允许跨 App 追踪后）</td><td>你同意本说明后，冷启动或观看激励视频时</td><td><a href="https://www.takuad.com/privacy-policy">takuad.com/privacy-policy</a></td></tr>
+      <tr><td>优量汇 SDK（GDT）</td><td>深圳市腾讯计算机系统有限公司</td><td>经 Taku 聚合投放广告</td><td>同上</td><td>同上</td><td><a href="https://imgcache.qq.com/gdt/cdn/adn/uniondoc/ylh_sdk_privacy_statement.html">优量汇 SDK 隐私保护声明</a></td></tr>
+      <tr><td>穿山甲 / GroMore SDK</td><td>北京巨量引擎网络技术有限公司</td><td>经 Taku 聚合投放广告</td><td>同上</td><td>同上</td><td><a href="https://www.csjplatform.com/supportcenter/5879/">GroMore 隐私合规指南</a></td></tr>
+      <tr><td>Smartdigimkt SDK</td><td>Smartdigimkt</td><td>经 Taku 聚合投放广告</td><td>同上</td><td>同上</td><td><a href="#">隐私政策</a></td></tr>
+      <tr><td>友盟统计 SDK（UMCommon）</td><td>友盟（阿里巴巴集团）</td><td>统计功能使用情况、崩溃分析，以改进产品</td><td>设备型号、系统版本、IDFV / 设备标识、IP 地址、App 使用时长与页面</td><td>仅在你于首次启动时同意本说明之后</td><td><a href="https://www.umeng.com/page/policy">友盟+ 隐私政策</a></td></tr>
+    </table>
+    <p>关于广告追踪：广告 SDK 启动前，iOS 会弹窗询问是否允许「跨 App 追踪」。你可以拒绝，拒绝后仍会看到广告，只是相关性较低；也可以随时在「设置 › 隐私与安全性 › 跟踪」中更改。在 App 内「设置 › 去广告」观看一段激励视频，可免除一天广告。</p>
+  </section>
+  <section>
+    <h2>三、权限的使用</h2>
+    <p>以下权限都只在你<strong>第一次使用对应功能时</strong>才会请求，拒绝后其他功能照常可用：</p>
+    <ul>
+      <li><strong>相机</strong> &mdash; 拍摄宝宝的照片和视频，扫描疫苗本或疫苗盒上的条码（识别在本机完成，画面不上传）。</li>
+      <li><strong>麦克风</strong> &mdash; 录制语音日记，拍摄视频时录音。</li>
+      <li><strong>相册</strong> &mdash; 从相册选择照片和视频加入记录；在你要求时把照片视频保存到系统相册。</li>
+      <li><strong>通知</strong> &mdash; 在你设置的时间发出疫苗、生日、喂奶等本地提醒。提醒由系统在本机触发，不经过网络。</li>
+      <li><strong>面容 ID / 触控 ID</strong> &mdash; 开启应用锁后用于解锁。本应用只获得「验证是否成功」的结果，接触不到你的生物特征数据。</li>
+    </ul>
+  </section>
+  <section>
+    <h2>四、网络访问</h2>
+    <p>本应用的记录功能完全离线可用。只有在你<strong>用链接添加了外部图片或视频</strong>之后，才会联网：</p>
+    <ul>
+      <li>查看或播放该内容时，会从<strong>你填写的网址</strong>加载；App 启动后也会在后台自动为还没有封面的视频链接生成封面，同样只访问该网址。对方服务器可能因此看到你的网络请求（如 IP 地址），这由对方的隐私政策约束。</li>
+      <li>你选择把链接内容保存到相册时，会从该网址下载。</li>
+    </ul>
+    <p>除此之外，本应用不与我们或任何第三方服务器通信。</p>
+  </section>
+  <section>
+    <h2>五、数据的导出、分享与备份</h2>
+    <p>备份文件（zip）、Excel 表格和成长册 PDF 只在你主动点击时生成，并通过系统分享面板<strong>由你决定</strong>发送到哪里。本应用不会自动发送这些文件。导出的文件包含宝宝的照片和健康记录，且<strong>未加密</strong>，请妥善保管。</p>
+  </section>
+  <section>
+    <h2>六、数据的保存与删除</h2>
+    <ul>
+      <li>你可以随时删除任意一条记录，或在「我的 › 数据与备份」中清空全部记录与照片视频（可选择是否一并删除 App 内保存的备份）。</li>
+      <li>「演示数据」单独保存，退出演示时只删除示例内容。</li>
+      <li>卸载本应用会删除它在本机保存的全部内容；已导出到别处的文件需要你自行删除。</li>
+      <li>由于我们从未取得你的数据，我们无法替你恢复或删除设备上的内容。</li>
+    </ul>
+  </section>
+  <section>
+    <h2>七、儿童隐私</h2>
+    <p>本应用面向成年家长，供家长记录自己孩子的成长；不面向儿童、不供儿童独立使用，也不向儿童收集任何个人信息。你为孩子记录的资料由你本人掌控，只保存在你的设备上。</p>
+  </section>
+  <section>
+    <h2>八、健康信息说明</h2>
+    <p>生长百分位依据世界卫生组织（WHO）0&ndash;24 月龄儿童生长标准，疫苗计划依据国家免疫规划儿童免疫程序，里程碑月龄为一般参考。上述内容仅供参考，不构成医疗建议，请以医生和接种门诊的意见为准。</p>
+  </section>
+  <section>
+    <h2>九、政策更新与联系我们</h2>
+    <p>如本政策有实质变化，我们会在更新本页面的同时更新 App 内的「隐私说明」，并在 App 更新说明中告知。</p>
+    <p>如有任何问题，请联系：<a href="mailto:RollinDunkan06@outlook.com">RollinDunkan06@outlook.com</a></p>
+  </section>
+</main>
+</body>
+</html>
